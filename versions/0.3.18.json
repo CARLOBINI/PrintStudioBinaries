@@ -1,0 +1,24 @@
+{
+  "version": "0.3.18",
+  "platform": "windows-x64",
+  "channel": "preview",
+  "requiredSupportDate": "2026-11-30",
+  "title": "Dev Studio 8i 0.3.18 - Windows 64 bit",
+  "unpackedBytes": 3231814818,
+  "packages": [],
+  "fileIndex": {
+    "encoding": "gzip",
+    "name": "files-0.3.18.json.gz",
+    "sha256": "b761d4528a1497aae76f2b1a5d5e98af7ec4730bdd83024207769c42380770f9",
+    "bytes": 557690,
+    "url": "https://github.com/CARLOBINI/PrintStudioBinaries/releases/download/v0.3.18/files-0.3.18.json.gz"
+  },
+  "transport": "files-v1",
+  "offlinePackages": [],
+  "sourceCommit": "0b2c09b2ce97804a415ec6edad70b5e7b329ba4e",
+  "setup": {
+    "url": "https://github.com/CARLOBINI/PrintStudioBinaries/releases/download/v0.3.18/PrintStudioSetup.exe",
+    "sha256": "bed8eb9c90193a39b981bd7af12962ad07b02974173ed13afb9a29207abba58d",
+    "bytes": 419328
+  }
+}
