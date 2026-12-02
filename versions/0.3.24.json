@@ -1,0 +1,49 @@
+{
+  "version": "0.3.24",
+  "platform": "windows-x64",
+  "channel": "preview",
+  "requiredSupportDate": "2026-12-02",
+  "title": "Dev Studio 8i 0.3.24 - Windows 64 bit",
+  "unpackedBytes": 3262572352,
+  "packages": [],
+  "fileIndex": {
+    "encoding": "gzip",
+    "name": "files-0.3.24.json.gz",
+    "sha256": "a8af2402e9e21f785619b6be42510df01655cc8f5a67edb64904406e293cf92b",
+    "bytes": 559078,
+    "url": "https://github.com/CARLOBINI/PrintStudioBinaries/releases/download/v0.3.24/files-0.3.24.json.gz"
+  },
+  "transport": "files-v1",
+  "offlinePackages": [
+    {
+      "name": "PrintStudio-0.3.24-windows-x64-part01.zip",
+      "url": "https://github.com/CARLOBINI/PrintStudioBinaries/releases/download/v0.3.24/PrintStudio-0.3.24-windows-x64-part01.zip",
+      "sha256": "ca19314554fa14f901c1f9d17350c9c63860b957d9e7e940ed34f648353015ff",
+      "bytes": 538462224
+    },
+    {
+      "name": "PrintStudio-0.3.24-windows-x64-part02.zip",
+      "url": "https://github.com/CARLOBINI/PrintStudioBinaries/releases/download/v0.3.24/PrintStudio-0.3.24-windows-x64-part02.zip",
+      "sha256": "e16050d7c1b36184110f570b02716c0d7cf6082b720ac7e4636626675546187f",
+      "bytes": 339212849
+    },
+    {
+      "name": "PrintStudio-0.3.24-windows-x64-part03.zip",
+      "url": "https://github.com/CARLOBINI/PrintStudioBinaries/releases/download/v0.3.24/PrintStudio-0.3.24-windows-x64-part03.zip",
+      "sha256": "25ab97625ca938da09e953dd4f6ccef615c0c868d5b6059470d046765ac0dd61",
+      "bytes": 442709882
+    },
+    {
+      "name": "PrintStudio-0.3.24-windows-x64-part04.zip",
+      "url": "https://github.com/CARLOBINI/PrintStudioBinaries/releases/download/v0.3.24/PrintStudio-0.3.24-windows-x64-part04.zip",
+      "sha256": "4de5cb80b6ed1053f307fa3778f75352d11eeae58211fcf64d7008e0082d5d5b",
+      "bytes": 310512758
+    }
+  ],
+  "sourceCommit": "10e490bbe80b7959442f2d322a37d86db4c742e3",
+  "setup": {
+    "url": "https://github.com/CARLOBINI/PrintStudioBinaries/releases/download/v0.3.24/PrintStudioSetup.exe",
+    "sha256": "1da0ec1da307672f4643013defca1c17c29333fd26edccd8ff42935aa48bd592",
+    "bytes": 419328
+  }
+}
